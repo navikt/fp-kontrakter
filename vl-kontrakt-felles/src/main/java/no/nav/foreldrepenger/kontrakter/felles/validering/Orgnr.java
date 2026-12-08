@@ -16,5 +16,5 @@ public @interface Orgnr {
 
     Class<?>[] payload() default {};
 
-    String message() default "Orgnummer er ikke ugyldig";
+    String message() default "Orgnummer er ugyldig";
 }
