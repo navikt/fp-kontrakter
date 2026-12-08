@@ -41,8 +41,8 @@ public record LosBehandlingDto(@NotNull UUID behandlingUuid,
                                // Foreløpig: SYKDOMSVURDERING, FARESIGNALER, DIREKTE_UTBETALING, REFUSJONSKRAV, MOR_UKJENT_UTLAND,
                                //            TILBAKEKREVING_SENDT_VARSEL, TILBAKEKREVING_OVER_FIRE_RETTSGEBYR
                                List<String> behandlingsegenskaper,
-                               LosTilbakeDto tilbakeDto) {
-
+                               LosTilbakeDto tilbakeDto,
+                               String ansvarligBeslutterIdent) {
 
     public record LosAksjonspunktDto(String definisjon, Aksjonspunkttype type, Aksjonspunktstatus status, LocalDateTime fristTid) { }
 
