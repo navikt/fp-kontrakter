@@ -67,10 +67,21 @@
 				<xsd:sequence>
 					<xsd:element name="aarsak" type="kv:Overfoeringsaarsaker" />
 					<xsd:element name="overfoeringAv" type="kv:Uttaksperiodetyper" />
+					<xsd:element minOccurs="0" name="gradering" type="ut:OverfoeringGradering" />
 				</xsd:sequence>
 				<xsd:anyAttribute processContents="lax" />
 			</xsd:extension>
 		</xsd:complexContent>
+	</xsd:complexType>
+	<xsd:complexType name="OverfoeringGradering">
+		<xsd:sequence>
+			<xsd:element name="arbeidtidProsent" type="xsd:double" />
+			<xsd:element name="erArbeidstaker" type="xsd:boolean" />
+			<xsd:element name="erFrilanser" type="xsd:boolean" />
+			<xsd:element name="erSelvst.næringsdrivende" type="xsd:boolean" />
+			<xsd:element minOccurs="0" name="arbeidsgiver" type="ut:Arbeidsgiver" />
+		</xsd:sequence>
+		<xsd:anyAttribute processContents="lax" />
 	</xsd:complexType>
 	<xsd:complexType name="Fordeling">
 		<xsd:sequence>
