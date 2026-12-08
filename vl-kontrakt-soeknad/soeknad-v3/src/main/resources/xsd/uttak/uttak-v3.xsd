@@ -80,7 +80,6 @@
 			<xsd:element name="erFrilanser" type="xsd:boolean" />
 			<xsd:element name="erSelvst.næringsdrivende" type="xsd:boolean" />
 			<xsd:element minOccurs="0" name="arbeidsgiver" type="ut:Arbeidsgiver" />
-			<xsd:element name="arbeidsforholdSomSkalGraderes" type="xsd:boolean" />
 		</xsd:sequence>
 		<xsd:anyAttribute processContents="lax" />
 	</xsd:complexType>
