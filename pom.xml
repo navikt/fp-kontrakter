@@ -20,7 +20,7 @@
     <url>https://github.com/navikt/fp-kontrakter</url>
 
 	<properties>
-        <felles.version>7.10.1</felles.version>
+        <felles.version>7.10.4</felles.version>
 
         <!-- SonarCloud options -->
         <sonar.moduleKey>${project.artifactId}</sonar.moduleKey>
@@ -208,7 +208,7 @@
                 <plugin>
                     <groupId>org.codehaus.mojo</groupId>
                     <artifactId>jaxb2-maven-plugin</artifactId>
-                    <version>4.3.0</version>
+                    <version>4.3.1</version>
                     <executions>
                         <execution>
                             <configuration>
